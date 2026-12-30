@@ -2,8 +2,10 @@ import os
 from pathlib import Path
 from dotenv import load_dotenv
 
+VERSION = "v2"
+
 BASE_DIR = Path(__file__).resolve().parents[2]
-FRONTEND_DIR = BASE_DIR / "funny_app" / "frontend"
+FRONTEND_DIR = BASE_DIR / "funny_app" /  "frontend" / VERSION
 DB_PATH = BASE_DIR / "funny_app" / "database" / "counter.db"
 
 load_dotenv(BASE_DIR / ".env")

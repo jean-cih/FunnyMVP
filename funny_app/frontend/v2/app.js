@@ -7,12 +7,6 @@ const triggerRadius = 50;
 const pushForce = 30;
 
 const btn = document.getElementById("hideBtn");
-const style = window.getComputedStyle(btn);
-const matrix = new DOMMatrix(style.transform);
-
-const baseOffsetX = matrix.m41;
-const baseOffsetY = matrix.m42;
-
 const authScreen = document.getElementById('authScreen');
 const appScreen = document.getElementById('appScreen');
 const errorMsg = document.getElementById('errorMsg');
@@ -113,7 +107,6 @@ async function logout(notifyServer = true) {
   showAuth();
 }
 
-// Навешиваем обработчики на кнопки
 document.getElementById('loginBtn').addEventListener('click', () => auth('login'));
 document.getElementById('registerBtn').addEventListener('click', () => auth('register'));
 document.getElementById('incBtn').addEventListener('click', () => send('increment'));
@@ -159,5 +152,4 @@ document.addEventListener('mousemove', (e) => {
       }
 });
 
-// Старт приложения
 showApp();
