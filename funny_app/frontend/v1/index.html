@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Счётчик нажатий</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  <!-- ЭКРАН ВХОДА / РЕГИСТРАЦИИ -->
+  <div id="authScreen" class="box">
+    <h2 class="title">Вход в аккаунт</h2>
+    <input type="text" id="usernameInput" placeholder="Логин">
+    <input type="password" id="passwordInput" placeholder="Пароль">
+    <button id="loginBtn">Войти</button>
+    <button id="registerBtn" class="btn-secondary">Регистрация</button>
+    <div id="errorMsg"></div>
+  </div>
+
+  <!-- ЭКРАН СЧЁТЧИКА -->
+  <div id="appScreen">
+    <div id="userInfo">Привет, <b id="displayUser"></b>!</div>
+    <div id="counter">0 $</div>
+    <div class="buttons">
+      <button id="incBtn">Нажми меня</button>
+      <button id="decBtn">Не нажимай меня</button>
+      <button id="resetBtn" class="btn-reset">Сбросить</button>
+    </div>
+    <button id="logoutBtn" class="btn-logout">Выйти</button>
+    <button id="hideBtn" class="btn-hide">Удачи</button>
+  </div>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
