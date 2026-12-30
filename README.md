@@ -1,1 +1,1 @@
-# Funny-MVP
+# FunnyMVP
